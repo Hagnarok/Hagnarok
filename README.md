@@ -25,8 +25,7 @@ Busco oportunidades de estágio e desenvolvimento júnior para consolidar meus c
 
 - [Corte Ágil](https://github.com/Hagnarok/Corte-Agil) — projeto integrador acadêmico de gestão de filas, com backend Spring Boot e frontend Angular.
 - [E-Commerce Sergião](https://github.com/Hagnarok/E-Commerce-Sergiao) — projeto acadêmico de backend para comércio eletrônico.
-- [LeiaTudo](https://github.com/Hagnarok/Projeto_Integrador_LeiaTudo) — projeto integrador acadêmico.
-- [SunStalker](https://github.com/Hagnarok/SunStalker.TCC) — projeto acadêmico.
+- [LeiaTudo](https://github.com/Hagnarok/Projeto_Integrador_LeiaTudo) — projeto integrador acadêmico com PHP, MySQL e Docker.
 
 Utilizo ferramentas de IA como apoio ao desenvolvimento e busco compreender, testar e aperfeiçoar os códigos e as soluções que utilizo.
 
